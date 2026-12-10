@@ -24,3 +24,4 @@ class Program
             Console.WriteLine($"{year} — НЕ високосний рік");
         }
     }
+{
